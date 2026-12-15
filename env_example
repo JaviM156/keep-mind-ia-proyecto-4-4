@@ -1,9 +1,9 @@
 GEMINI_API_KEY=pega-aqui-tu-llave
 GEMINI_MODEL=gemini-3.1-flash-lite
-# Supabase (opcional). Sin estas dos variables, consultar_hitos responde CRONOGRAMA NO DISPONIBLE.
+# Supabase (opcional). Dejalas vacias y consultar_hitos responde CRONOGRAMA NO DISPONIBLE.
 # SUPABASE_URL es la direccion base del proyecto, sin /rest/v1. SUPABASE_KEY es la llave anon.
-SUPABASE_URL=https://TU-PROYECTO.supabase.co
-SUPABASE_KEY=pega-aqui-tu-llave-anon
+SUPABASE_URL=
+SUPABASE_KEY=
 # 0 = el registro de cambios es SIMULADO (por defecto). 1 = escribe de verdad en la tabla change_requests.
 REGISTRO_REAL=0
 # Opcional: trazas en LangSmith
