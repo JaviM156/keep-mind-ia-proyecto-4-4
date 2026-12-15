@@ -15,11 +15,15 @@ En el seguimiento de lanzamientos de vehículos, el Project Manager (PM) recibe 
 - No responde temas ajenos al proyecto ni usa datos personales.
 - No inventa áreas, hitos ni fechas: si un servicio no responde, lo dice.
 
+## Requisitos
+- Python 3.12 (probado con 3.12.10 en Windows).
+- Una llave de Gemini del nivel gratuito (Google AI Studio).
+- 
 ## Instalación (paso a paso)
 1. `python -m venv .venv`
 2. Activa el entorno: `source .venv/bin/activate` (macOS/Linux) o `.venv\Scripts\activate` (Windows)
 3. `pip install -r requirements.txt`
-4. Copia `env_example` a `.env` y pega TU llave de Gemini (el archivo `.env` NO se sube: está en `.gitignore`)
+4. Copia `env_example` a `.env` (`copy env_example .env` en Windows, `cp env_example .env` en macOS/Linux) y pega TU llave de Gemini en `GEMINI_API_KEY`. Las líneas de Supabase pueden quedar vacías. El archivo `.env` NO se sube: está en `.gitignore`sube: está en `.gitignore`)
 5. **Arranque:** `python src/main.py`
 
 ## Servicios externos
